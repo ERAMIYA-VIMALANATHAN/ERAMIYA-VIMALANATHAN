@@ -4,8 +4,8 @@
     <source type="image/avif" srcset="./assets/desk-loop-wide.avif">
     <img width="100%" src="./assets/desk-loop.webp" alt="Pixel characters spring to life around a sleeping programmer and return to their shelves.">
   </picture><picture>
-    <source media="(min-width: 1001px)" srcset="./assets/profile-wide-clean.png">
-    <img width="100%" src="./assets/profile-small-clean.png" alt="Eramiya Vimalanthan — AI Developer. I explore agentic AI, machine learning and data science, and build web applications.">
+    <source media="(min-width: 1001px)" srcset="./assets/profile-wide-name.png">
+    <img width="100%" src="./assets/profile-small-name.png" alt="Eramiya Vimalanathan — AI Developer. I explore agentic AI, machine learning and data science, and build web applications.">
   </picture><br>
   <a href="https://github.com/ERAMIYA-VIMALANATHAN/Edge-AI-Based-Industrial-Safety-Violation-Detection-System"><picture><source media="(min-width: 1280px)" srcset="./assets/industrial-safety.svg"><img src="./assets/industrial-safety-small.jpg" alt="Edge AI for industrial safety — Spots missing helmets and safety vests in camera feeds and alerts workers with a buzzer or vibration."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Lung-Histopathalogy"><picture><source media="(min-width: 1280px)" srcset="./assets/histopathology.svg"><img src="./assets/histopathology-small.jpg" alt="Lung histopathology — Tests whether adding a lightweight transformer to GhostNet improves how it classifies lung tissue images."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Brown_Voice_Robot"><picture><source media="(min-width: 1280px)" srcset="./assets/brown-voice-robot.svg"><img src="./assets/brown-voice-robot-small.jpg" alt="Brown Voice Robot — A voice assistant that listens, answers questions, and speaks its responses. Photo of the robot with its team."></picture></a><br>
   <img width="100%" src="./assets/after-dark.jpg" alt="Pixelated hands reach across a desktop window beside Hello World and a coffee-drinking mascot.">
@@ -23,9 +23,9 @@
 </p>
 
 <details>
-<summary>Eramiya Vimalanthan · Profile and project links</summary>
+<summary>Eramiya Vimalanathan · Profile and project links</summary>
 
-# Eramiya Vimalanthan
+# Eramiya Vimalanathan
 
 **AI Developer**
 
