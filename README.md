@@ -1,14 +1,14 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 1000px)" type="image/avif" srcset="./assets/desk-loop-mobile.avif">
-    <source type="image/avif" srcset="./assets/desk-loop-wide.avif">
+    <source media="(max-width: 1000px)" type="image/avif" srcset="./assets/desk-mobile-lite.avif">
+    <source type="image/avif" srcset="./assets/desk-wide-lite.avif">
     <img width="100%" src="./assets/desk-loop.webp" alt="Pixel characters spring to life around a sleeping programmer and return to their shelves.">
   </picture><picture>
-    <source media="(min-width: 1001px)" srcset="./assets/profile-wide-name.png">
-    <img width="100%" src="./assets/profile-small-name.png" alt="Eramiya Vimalanathan — AI Developer. I explore agentic AI, machine learning and data science, and build web applications.">
+    <source media="(min-width: 1001px)" srcset="./assets/profile-wide-name.webp">
+    <img width="100%" src="./assets/profile-small-name.webp" alt="Eramiya Vimalanathan — AI Developer. I explore agentic AI, machine learning and data science, and build web applications.">
   </picture><br>
-  <a href="https://github.com/ERAMIYA-VIMALANATHAN/Edge-AI-Based-Industrial-Safety-Violation-Detection-System"><picture><source media="(min-width: 1280px)" srcset="./assets/industrial-safety.svg"><img src="./assets/industrial-safety-small.jpg" alt="Edge AI for industrial safety — Spots missing helmets and safety vests in camera feeds and alerts workers with a buzzer or vibration."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Lung-Histopathalogy"><picture><source media="(min-width: 1280px)" srcset="./assets/histopathology.svg"><img src="./assets/histopathology-small.jpg" alt="Lung histopathology — Tests whether adding a lightweight transformer to GhostNet improves how it classifies lung tissue images."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Brown_Voice_Robot"><picture><source media="(min-width: 1280px)" srcset="./assets/brown-voice-robot.svg"><img src="./assets/brown-voice-robot-small.jpg" alt="Brown Voice Robot — A voice assistant that listens, answers questions, and speaks its responses. Photo of the robot with its team."></picture></a><br>
-  <img width="100%" src="./assets/after-dark.jpg" alt="Pixelated hands reach across a desktop window beside Hello World and a coffee-drinking mascot.">
+  <a href="https://github.com/ERAMIYA-VIMALANATHAN/Edge-AI-Based-Industrial-Safety-Violation-Detection-System"><picture><source media="(min-width: 1280px)" srcset="./assets/industrial-safety-card.svg"><img src="./assets/industrial-safety-small.webp" alt="Edge AI for industrial safety — Spots missing helmets and safety vests in camera feeds and alerts workers with a buzzer or vibration."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Lung-Histopathalogy"><picture><source media="(min-width: 1280px)" srcset="./assets/histopathology-card.svg"><img src="./assets/histopathology-small.webp" alt="Lung histopathology — Tests whether adding a lightweight transformer to GhostNet improves how it classifies lung tissue images."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Brown_Voice_Robot"><picture><source media="(min-width: 1280px)" srcset="./assets/brown-voice-robot-card.svg"><img src="./assets/brown-voice-robot-small.webp" alt="Brown Voice Robot — A voice assistant that listens, answers questions, and speaks its responses. Photo of the robot with its team."></picture></a><br>
+  <img width="100%" src="./assets/after-dark.webp" alt="Pixelated hands reach across a desktop window beside Hello World and a coffee-drinking mascot.">
 </p>
 
 **Tech stack**<br>Python · PyTorch · OpenCV · TensorFlow.js<br>TypeScript · React · Node.js · Supabase
