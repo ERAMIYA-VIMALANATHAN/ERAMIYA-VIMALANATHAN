@@ -7,7 +7,7 @@
     <source media="(min-width: 1001px)" srcset="./assets/profile-wide.jpg">
     <img width="100%" src="./assets/profile-small.jpg" alt="Eramiya Vimalanthan — computer vision and full-stack development. AI and Data Science student at St. Joseph’s Institute of Technology. Selected projects follow.">
   </picture><br>
-  <a href="https://github.com/ERAMIYA-VIMALANATHAN/Edge-AI-Based-Industrial-Safety-Violation-Detection-System"><picture><source media="(min-width: 1280px)" srcset="./assets/industrial-safety.svg"><img src="./assets/industrial-safety-small.jpg" alt="Edge AI for industrial safety — Spots missing helmets and safety vests in camera feeds and alerts workers with a buzzer or vibration."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Lung-Histopathalogy"><picture><source media="(min-width: 1280px)" srcset="./assets/histopathology.svg"><img src="./assets/histopathology-small.jpg" alt="Lung histopathology — Tests whether adding a lightweight transformer to GhostNet improves how it classifies lung tissue images."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Ai-Interview-agent"><picture><source media="(min-width: 1280px)" srcset="./assets/interviews.svg"><img src="./assets/interviews-small.jpg" alt="AI Interview Agent — Runs mock interviews by voice or text and prompts candidates to revisit key points they missed."></picture></a><br>
+  <a href="https://github.com/ERAMIYA-VIMALANATHAN/Edge-AI-Based-Industrial-Safety-Violation-Detection-System"><picture><source media="(min-width: 1280px)" srcset="./assets/industrial-safety.svg"><img src="./assets/industrial-safety-small.jpg" alt="Edge AI for industrial safety — Spots missing helmets and safety vests in camera feeds and alerts workers with a buzzer or vibration."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Lung-Histopathalogy"><picture><source media="(min-width: 1280px)" srcset="./assets/histopathology.svg"><img src="./assets/histopathology-small.jpg" alt="Lung histopathology — Tests whether adding a lightweight transformer to GhostNet improves how it classifies lung tissue images."></picture></a><a href="https://github.com/ERAMIYA-VIMALANATHAN/Brown_Voice_Robot"><picture><source media="(min-width: 1280px)" srcset="./assets/brown-voice-robot.svg"><img src="./assets/brown-voice-robot-small.jpg" alt="Brown Voice Robot — A voice assistant that listens, answers questions, and speaks its responses. Photo of the robot with its team."></picture></a><br>
   <img width="100%" src="./assets/after-dark.jpg" alt="Pixelated hands reach across a desktop window beside Hello World and a coffee-drinking mascot.">
 </p>
 
@@ -32,7 +32,7 @@ Spots missing helmets and safety vests in camera feeds and alerts workers with a
 **[Lung histopathology](https://github.com/ERAMIYA-VIMALANATHAN/Lung-Histopathalogy)**<br>
 Tests whether adding a lightweight transformer to GhostNet improves how it classifies lung tissue images.
 
-**[AI Interview Agent](https://github.com/ERAMIYA-VIMALANATHAN/Ai-Interview-agent)**<br>
-Runs mock interviews by voice or text and prompts candidates to revisit key points they missed.
+**[Brown Voice Robot](https://github.com/ERAMIYA-VIMALANATHAN/Brown_Voice_Robot)**<br>
+A voice assistant that listens, answers questions, and speaks its responses.
 
 </details>
