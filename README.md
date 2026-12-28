@@ -15,7 +15,12 @@
 
 ## Connect
 
-### [Email](mailto:eramiyavimalanathan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/eramiya-vimalathan-m/) · [LeetCode](https://leetcode.com/u/Eramiya_Vimlanathan_9767/) · [SkillRack](https://www.skillrack.com/faces/resume.xhtml?id=493879&key=8ae8474c5217fc8c2d958de92e74bc385a1139a0)
+<p>
+  <a href="mailto:eramiyavimalanathan@gmail.com" title="Email"><img src="./assets/connect-email.svg" width="48" height="48" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/eramiya-vimalathan-m/" title="LinkedIn"><img src="./assets/connect-linkedin.svg" width="48" height="48" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/Eramiya_Vimlanathan_9767/" title="LeetCode"><img src="./assets/connect-leetcode.svg" width="48" height="48" alt="LeetCode"></a>
+  <a href="https://www.skillrack.com/faces/resume.xhtml?id=493879&amp;key=8ae8474c5217fc8c2d958de92e74bc385a1139a0" title="SkillRack"><img src="./assets/connect-skillrack.svg" width="132" height="48" alt="SkillRack"></a>
+</p>
 
 <details>
 <summary>Eramiya Vimalanthan · Profile and project links</summary>
