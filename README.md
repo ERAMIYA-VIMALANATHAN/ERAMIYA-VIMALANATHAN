@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(max-width: 1000px)" type="image/avif" srcset="./assets/desk-mobile.avif">
-    <source type="image/avif" srcset="./assets/desk-wide.avif">
-    <img width="100%" src="./assets/desk.webp" alt="Pixel characters spring to life around a sleeping programmer and return to their shelves.">
+    <source media="(max-width: 1000px)" type="image/avif" srcset="./assets/desk-loop-mobile.avif">
+    <source type="image/avif" srcset="./assets/desk-loop-wide.avif">
+    <img width="100%" src="./assets/desk-loop.webp" alt="Pixel characters spring to life around a sleeping programmer and return to their shelves.">
   </picture><picture>
     <source media="(min-width: 1001px)" srcset="./assets/profile-wide-clean.png">
     <img width="100%" src="./assets/profile-small-clean.png" alt="Eramiya Vimalanthan — AI Developer. I explore agentic AI, machine learning and data science, and build web applications.">
